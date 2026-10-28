@@ -194,6 +194,12 @@ int f(int n) {
 ---
 **Задачи**
 
+- [**Solve Me First**](https://www.hackerrank.com/challenges/solve-me-first/problem)
+
+- [**Съквартиранти**](https://www.hackerrank.com/contests/sda-hw-1-2022/challenges/1-410/problem)
+
+- [**Single Number**](https://leetcode.com/problems/single-number/)
+
 - [**Two Sum**](https://leetcode.com/problems/two-sum/) 
 
 - [**Plus One**](https://leetcode.com/problems/plus-one/)
@@ -201,3 +207,7 @@ int f(int n) {
 - [**Move Zeroes**](https://leetcode.com/problems/move-zeroes)
 
 - [**Valid Palindrome II**](https://leetcode.com/problems/valid-palindrome-ii)
+
+- [**Rotate Array**](https://leetcode.com/problems/rotate-array)
+
+- [**Container With Mostv Water**](https://leetcode.com/problems/container-with-most-water)
