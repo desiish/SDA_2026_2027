@@ -23,3 +23,7 @@
 [**Dundee The Crocodile**](https://www.hackerrank.com/contests/sda-exam-27-01-19-/challenges/dundee-the-crocodile)
 
 [**Анаграма на изречение**](https://www.hackerrank.com/contests/5-2023-2024/challenges/challenge-4497)
+
+[**Тройки чорапи**](https://www.hackerrank.com/contests/sda-2025-2026-final-exam-ghquw/challenges/sock-triplets/problem?isFullScreen=false)
+
+[**Рутери**](https://www.hackerrank.com/contests/sda-2025-2026-final-exam-ghquw/challenges/challenge-6114/problem?isFullScreen=false)
